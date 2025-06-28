@@ -106,3 +106,10 @@ destroy_window()
 - **Primitive**: Basic geometric shape (point, line, triangle, rectangle)
 - **Frame**: Single complete image rendered to screen (typically 30 or 60 frames per second)
 - **Backbuffer**: Hidden buffer where the next frame is drawn before being displayed
+
+
+## Known Issues
+- [#1 Segfault when choosing the Display ID to be 0](https://github.com/expigo/Caesar/issues/1)
+- [#2 Add boundary checks for draw_rect()](https://github.com/expigo/Caesar/issues/2)
+- [#3 Inefficient Buffer Clearing](https://github.com/expigo/Caesar/issues/3)
+- [#4 There are better (more efficient) implementations for draw_grid() available](https://github.com/expigo/Caesar/issues/4)
