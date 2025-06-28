@@ -1,6 +1,8 @@
 # Project Log: Chapter 1 (Foundation) - Setting up SDL3 and Basic Rendering Pipeline
 This initial implementation establishes the core foundation for the Caesar 3D renderer, focusing on setting up a robust SDL3-based graphic pipeline and implementing fundamental pixel-level operations.
 
+[Browse the complete code for this chapter (tag: ch1-initial-setup)](https://github.com/expigo/Caesar/releases/tag/ch1-initial-setup)
+
 ## What the current code accomplishes
 ### Core Graphics Pipeline Setup
 * Initializes SDL3 with video subsystem support and comprehensive error handling
