@@ -1,4 +1,4 @@
-### Welcome to the Caesar 3D renderer wiki!
+# Welcome to the Caesar 3D renderer wiki!
 
 Caesar 3D Renderer is a personal project dedicated to exploring the fascinating world of computer graphics and reinforcing C programming skills. This wiki serves as a central hub for documentation, project progress, and in-depth explanations of the concepts being implemented. The goal is to built a 3D render from the ground up.
 
