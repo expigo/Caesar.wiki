@@ -27,7 +27,7 @@ Planned
 * Mesh Loading: Support for loading .obj files.
 * Rasterization: Converting 3D triangles into 2D pixels.
 * Shading & Texturing: Applying colors and textures to models.
-* Lighting Models: Implementing basic lighting (e.g., Flat, Shading, Phong, etc.).
+* Lighting Models: Implementing basic lighting (e.g., Flat Shading, Phong, etc.).
 * Z-Buffering: Correct depth handling.
 
 ## Project Log & Tutorials
