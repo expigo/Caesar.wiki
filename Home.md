@@ -32,9 +32,3 @@ Planned
 
 ## Project Log & Tutorials
 This section will be regularly updated with articles and tutorials explaining the concepts and techniques used in this project. It's a space for me to solidify my own understanding by teaching others.
-
-## Known Issues
-- [#1 Segfault when choosing the Display ID to be 0](https://github.com/expigo/Caesar/issues/1)
-- [#2 Add boundary checks for draw_rect()](https://github.com/expigo/Caesar/issues/2)
-- [#3 Inefficient Buffer Clearing](https://github.com/expigo/Caesar/issues/3)
-- [#4 There are better (more efficient) implementations for draw_grid() available](https://github.com/expigo/Caesar/issues/4)
