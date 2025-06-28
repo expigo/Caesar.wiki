@@ -9,7 +9,26 @@ This project was born out of a passion for learning and a desire to delve deep i
 * **To build a functional 3D renderer**: Implementing core features and functionalities in C with SDL3.
 * **To document the development process**: Sharing knowledge and insights gained along the way.
 
+## Current stage
+* **Foundation Established**. the initial project structure is complete, includeing a Makefile, SDL3 integration for windowing and input, and a robust main loop - fundamental pixel-level rendering operations are implemented.
 
+## Key Features
+Below is a list of the currently implemented and planned features for the Caesar 3D Renderer.
+
+### Implemented
+* C/SDL3 Project Skeleton: A working Makefile and build process.
+* Window and Renderer Initialization: Fullscreen window creation using SDL3.
+* Color Buffer: A memory buffer to which we can write pixel data.
+* Main Game Loop: A structured loop for input, updates, and rendering.
+* Basic 2D Primitives: Functions to draw rectangles and grids directly to the color buffer.
+
+Planned
+* 3D Math Library: Vector and Matrix operations.
+* Mesh Loading: Support for loading .obj files.
+* Rasterization: Converting 3D triangles into 2D pixels.
+* Shading & Texturing: Applying colors and textures to models.
+* Lighting Models: Implementing basic lighting (e.g., Flat, Shading, Phong, etc.).
+* Z-Buffering: Correct depth handling.
 
 ## Project Log & Tutorials
 This section will be regularly updated with articles and tutorials explaining the concepts and techniques used in this project. It's a space for me to solidify my own understanding by teaching others.
