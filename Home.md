@@ -21,6 +21,7 @@ Below is a list of the currently implemented and planned features for the Caesar
 * Color Buffer: A memory buffer to which we can write pixel data.
 * Main Game Loop: A structured loop for input, updates, and rendering.
 * Basic 2D Primitives: Functions to draw rectangles and grids directly to the color buffer.
+* Modular Architecture
 
 Planned
 * 3D Math Library: Vector and Matrix operations.
